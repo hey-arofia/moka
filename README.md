@@ -15,9 +15,9 @@
 
 ## Why Moka
 
-Most private messengers either demand a phone number or email address, creating a permanent identity graph, or expose raw cryptographic jargon — public keys, seed phrases, server URLs — that intimidates casual users.
+Moka is built on RFC 9420 Messaging Layer Security (MLS) and designed to feel effortless: expiring magic links, 3-word pairing codes, QR scans, and a distraction-free monochrome interface.
 
-Moka pairs RFC 9420 Messaging Layer Security (MLS) with human-first connection rituals (expiring magic links, 3-word pairing codes, QR scans) and a distraction-free monochrome interface.
+Privacy is built in from the start. There is no phone number, no email address, no username, and no global directory — your identity is generated on your device and stays yours.
 
 ## Non-Negotiable Invariants
 
